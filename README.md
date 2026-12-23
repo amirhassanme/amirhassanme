@@ -9,15 +9,20 @@ I'm a full-stack software engineer. I build web applications from end to end: th
 - **Data:** schema design, migrations and query tuning
 - **Delivery:** automated tests, CI/CD pipelines and containerized deployments
 
-## Tools
+## Skills
 
 | Area | Technologies |
 | --- | --- |
-| Languages | TypeScript, JavaScript, Python, SQL |
-| Frontend | React, Next.js, Tailwind CSS |
-| Backend | Node.js, Express, FastAPI |
-| Databases | PostgreSQL, MongoDB, Redis |
-| Infrastructure | Docker, GitHub Actions, Linux |
+| Languages | TypeScript, JavaScript, Python, Go, SQL, HTML, CSS, Bash |
+| Frontend | React, Next.js, Vue.js, Redux, TanStack Query, Tailwind CSS, Sass, Vite |
+| Backend | Node.js, Express, NestJS, FastAPI, Django |
+| APIs | REST, GraphQL, WebSockets, OpenAPI, OAuth 2.0, JWT |
+| Databases | PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch, Prisma |
+| Messaging | RabbitMQ, Kafka |
+| Testing | Jest, Vitest, Playwright, Cypress, Pytest |
+| Cloud and DevOps | AWS, Docker, Kubernetes, Terraform, GitHub Actions, Nginx, Linux |
+| Monitoring | Prometheus, Grafana, Sentry |
+| Workflow | Git, GitHub, Jira, Figma, Postman |
 
 ## How I work
 
